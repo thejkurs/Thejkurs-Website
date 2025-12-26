@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' cdn.jsdelivr.net cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' cdnjs.cloudflare.com; img-src 'self' data: https:; font-src 'self' cdnjs.cloudflare.com data:; connect-src 'self';">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="no-referrer">
+ 
+  <link rel="stylesheet" href="./src/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Thejkurs - Portfolio</title>
+</head>
+
+<body>
+  <div id="particles-js"></div>
+
+  <!-----------------   header or whatever I want, yo   ---------------------->
+
+  <header>
+    <nav class="menu">
+      <div class="logo">
+        <img src="src/img/brush3.png" alt="Logo Thejkurs">
+      </div>
+      <div class="social-icons">
+        <a href="https://discord.com/users/tthejkurs" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-discord"></i>
+        </a>
+        <a href="https://github.com/thejkurs" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://instagram.com/thejkurs.py" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-----------------   first apresentation part ur son of a bitch   ---------------------->
+
+  <section class="apresentation">
+    <div class="text">
+      <h1>Hi, I'm Thejkurs!</h1>
+      <h2>Fullstack Developer</h2>
+      <p>Hi my name is Matheus, but you can call me <strong id="texto-clicavel" class="strong">Thejkurs.</strong><br> I
+        am a Fullstack Developer and <strong>CyberSecurity</strong> student.</p>
+
+      <i class="fa-brands fa-html5" id="html5"></i>
+      <i class="fa-brands fa-css3-alt" id="css3"></i>
+      <i class="fa-brands fa-square-js" id="js"></i>
+      <i class="fa-brands fa-python" id="python"></i>
+      <i class="fa-solid fa-database" id="sql"></i>
+    </div>
+
+    <div class="image">
+      <img src="src/img/brush3.png" alt="brusher">
+    </div>
+  </section>
+
+  <!-----------------   this part aint ur business ur muthapukkin get fuck out here, bitch   ---------------------->
+
+  <section>
+    <div id="tela-gigante" class="tela-gigante" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="box-informacoes">
+        <h2>FAQ - WHY THEJKURS?</h2>
+        <p>Thej = means þegn, "Warrior" or "Noble". <br> Kurs = means Korsi, "Famous" or "Ilustrious" <br>
+          <br> Thejkurs = Theus = Matheus.
+        </p>
+        <button id="botao-fechar" type="button">Close</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="./src/particles-config.js"></script>
+  <script src="./src/script.js"></script>
+
+</body>
+
+</html>
